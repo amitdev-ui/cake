@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=cake/">
+  <link rel="canonical" href="cake/">
+  <title>Beleniss</title>
+  <script>
+    (function () {
+      var target = "cake/";
+      if (location.pathname && !/\/$/.test(location.pathname)) {
+        var parts = location.pathname.split("/");
+        if (parts[parts.length - 1].indexOf(".") !== -1) {
+          target += parts.slice(0, -1).join("/") + "/";
+        }
+      }
+      location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <a href="cake/">Continue</a>
+</body>
+</html>
